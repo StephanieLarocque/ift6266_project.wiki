@@ -1,10 +1,11 @@
-# IFT6266 Project : inpainting
+!# IFT6266 Project : inpainting
 
 Blog link : https://stephanielarocque.github.io/ift6266_project/
 
 ## March 20th
 
 My GAN model doesn't perform well. Since I thought my Jupyter Notebook was using GPU, but wasn't, I had problems because it just freezed my screen and everything when I tried to run 1 epoch. I finally got my GAN to "train", but NaNs occur after 2 or 3 epochs - and therefor *very* bad results for the generator
+[](blog_img_and_results/gan_crazy_result.png)
 
 #### To do :
 Maybe directly train using a DCGAN or Plug-and-Play network.
